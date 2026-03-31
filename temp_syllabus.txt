@@ -1,0 +1,21 @@
+Operating Systems (BCSE303L)
+Introduction & Structures
+OS Functionality, Monolithic kernel, Layered OS structure, Modular OS design, Micro-kernel models, OS Abstractions, Process management, Resource management, OS Security influence, Networking influence, Multimedia influence.
+
+OS Principles & Process Management
+System calls, System Application Call Interface, User mode vs Kernel mode, Hardware Interrupts, Process Control Block, Ready List, Unix process creation, User level threads, Kernel level threads, Thread models.
+
+CPU Scheduling & Deadlocks
+Pre-emptive scheduling, Non-pre-emptive scheduling, Multiprocessor scheduling, Deadlock prevention, Deadlock avoidance, Deadlock detection, Deadlock recovery, Resource allocation algorithms.
+
+Concurrency & Synchronization
+Inter-process communication, Synchronization primitives, Peterson’s solution, Bakery algorithm, Synchronization hardware, Semaphores, Dining Philosophers problem, Monitors, IPC in Unix, Scalable Locks, Lock-free coordination.
+
+Memory Management
+Memory allocation strategies, Caching, Translation Lookaside Buffer, Paging, Segmentation, Demand Paging, Page Faults, Page Replacement algorithms, Thrashing, Working Set model.
+
+Virtualization & File Systems
+Hardware Virtualization, Software Virtualization, Hypervisors, Container virtualization, File system directory structures, File allocation methods, File system recovery, Journaling, Soft updates, Log-structured file system, Distributed file system.
+
+Storage, Protection & Security
+Disk structure, Disk scheduling algorithms, Seek time optimization, Rotational latency, OS System threats, Policy vs mechanism, Access control matrix, Authentication, Capability based systems, Mobile OS scaling.

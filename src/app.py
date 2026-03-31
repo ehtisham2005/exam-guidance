@@ -208,7 +208,7 @@ with tab_tutor:
             sys_msg = f"Expert Tutor for {chat_topic}. Context: {ctx}. Use Markdown."
             with st.chat_message("assistant"):
                 stream = client.chat.completions.create(
-                    model="llama3-70b-8192", 
+                    model="llama-3.3-70b-versatile", 
                     messages=[{"role": "system", "content": sys_msg}] + st.session_state['history'],
                     stream=True
                 )
